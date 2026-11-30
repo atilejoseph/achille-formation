@@ -109,6 +109,34 @@ sinon
 	instruction;
 finsi
 
+----------------------------------------case------------------------------------
+VARIABLES
+firnbre (float) = 0;
+secnbre (float) = 0;
+
+DEBUT
+	affiche "operation à faire";
+	affiche "1 pour addition"; 
+	affiche "2 pour soustraction";
+	affiche "3 pour multiplication";
+	affiche "4 pour division";
+
+	firnbre = lire "entrez le premier nombre";
+
+	ope = lire "entree l'operation";
+
+	secnbre = lire "entrez le second nombre";
+
+	case ope :
+		1- result = firnbre + secnbre;
+		2- result = firnbre - secnbre;
+		3- result = firnbre * secnbre;
+	autrement
+		4- result = firnbre / secnbre;
+	fincase
+	
+	affiche result
+FIN
 --------------------------------------------------------------------------------
 
 Partie 9 : les boucles
