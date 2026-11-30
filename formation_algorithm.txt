@@ -108,3 +108,7 @@ si condition alors
 sinon
 	instruction;
 finsi
+
+--------------------------------------------------------------------------------
+
+Partie 9 : les boucles
