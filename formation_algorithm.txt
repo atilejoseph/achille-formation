@@ -139,4 +139,20 @@ DEBUT
 FIN
 --------------------------------------------------------------------------------
 
-Partie 9 : les boucles
+Partie 9 : les boucles (Pour, tantque, ...)
+
+
+DEBUT
+	pour condition faire: 
+		afficher "je suis en paix avec moi meme";
+	finpour
+FIN
+------------------------------------------------------
+
+DEBUT
+	i=0;
+	tantque i <= 10 faire:
+		affiche "je suis en paix avec moi meme";
+		i = i+1
+	fintantque
+FIN
